@@ -10,6 +10,10 @@ public class HelloController {
     @FXML
     protected void onHelloButtonClick() {
         welcomeText.setText("Welcome to OOP Tutorial new class");
+
         System.out.println("10");
+
+        System.out.print("GitHub");
+
     }
 }
